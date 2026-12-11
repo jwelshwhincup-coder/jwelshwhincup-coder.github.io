@@ -20,7 +20,7 @@ Email **jwelshwhincup@gmail.com**. We usually reply within two working days.
 
 **How do I get coins?** You earn coins every time you solve a level, and from medals. You can also watch a short video for coins, or buy a coin pack.
 
-**What does Minimate Pro do?** Pro removes the ads between levels and unlocks the Pro boards. It's a one-time purchase.
+**What does Minimate Pro do?** Pro removes the ads between levels and gives you unlimited hints. It's a one-time purchase.
 
 **I bought something and it isn't showing.** Open **Settings › Restore purchases**. If that doesn't help, email us with the date of the purchase.
 
