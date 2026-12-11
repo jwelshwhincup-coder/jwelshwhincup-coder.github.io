@@ -6,3 +6,8 @@ title: Thirst
 
 - [Privacy policy](/thirst/privacy/)
 - [Support](/thirst/support/)
+
+# Minimate: Chess Puzzles
+
+- [Privacy policy](/minimate/privacy/)
+- [Support](/minimate/support/)
